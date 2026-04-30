@@ -1,0 +1,7 @@
+dataset,split,sentences,entities,relations
+ADKG,train,5605,14611,3939
+ADKG,dev,1206,3099,788
+ADKG,test,1220,3149,769
+MDKG,train,4825,20737,7559
+MDKG,dev,941,3963,1570
+MDKG,test,912,3960,1431

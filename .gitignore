@@ -1,0 +1,33 @@
+# Data
+data/
+*.json
+
+# Trained model outputs and logs
+results/spert_models/
+results/spert_logs/
+*.bin
+*.pt
+*.pth
+*.ckpt
+events.out.tfevents.*
+
+# External cloned repo
+external_spert/
+
+# Notebook/system junk
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+**/__pycache__/
+*.pyc
+.DS_Store
+
+# Temporary notes
+WHERE_I_LEFT_OFF.txt
+
+
+# Dataset text examples
+results/edge_case_examples.csv
+results/overlapping_entity_examples.csv
+
+

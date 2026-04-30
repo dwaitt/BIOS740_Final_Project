@@ -1,0 +1,3 @@
+dataset,epochs,entity_micro_precision,entity_micro_recall,entity_micro_f1,relation_micro_precision,relation_micro_recall,relation_micro_f1,relation_type_micro_precision,relation_type_micro_recall,relation_type_micro_f1
+ADKG,3,63.18,75.35,68.73,41.91,47.58,44.56,37.53,42.6,39.9
+MDKG,3,79.93,81.48,80.69,54.22,52.45,53.32,47.76,46.21,46.97

@@ -1,0 +1,16 @@
+dataset,entity_type,count
+ADKG,method,2736
+ADKG,disease,8579
+ADKG,other,1540
+ADKG,drug,2857
+ADKG,gene,4920
+ADKG,mutation,227
+MDKG,method,7972
+MDKG,region,1161
+MDKG,disease,8951
+MDKG,physiology,1615
+MDKG,gene,1298
+MDKG,Health_factors,4498
+MDKG,drug,2145
+MDKG,signs,557
+MDKG,symptom,463
